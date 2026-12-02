@@ -27,7 +27,7 @@
     <meta name="robots" content="index,follow" />
     <meta
       name="description"
-      content="Scary-RF - low-cost, open-source ESP32 + CC1101 Sub-GHz RF research tool. Capture, analyze and replay 315/433 MHz signals, spectrum analyzer, WiFi Deauther, BLE spam and more."
+      content="Scary-RF - low-cost, open-source ESP32 + CC1101 Sub-GHz RF research tool. Capture, analyze and replay 315/433 MHz signals, spectrum analyzer, WiFi Deauther, BLE spam, ESP-NOW remote control and more."
     />
     <link rel="canonical" href="https://scary.com.br" />
     <meta property="og:title" content="SCARY RF" />
@@ -37,7 +37,7 @@
     <meta property="og:site_name" content="SCARY RF" />
     <meta
       property="og:description"
-      content="Open-source ESP32 + CC1101 Sub-GHz RF research tool. Capture, analyze and replay 315/433 MHz signals, spectrum analyzer, WiFi Deauther, BLE spam and more."
+      content="Open-source ESP32 + CC1101 Sub-GHz RF research tool. Capture, analyze and replay 315/433 MHz signals, spectrum analyzer, WiFi Deauther, BLE spam, ESP-NOW remote control and more."
     />
     <title>SCARY RF</title>
   </head>
@@ -96,8 +96,8 @@
             <h2 data-en="What is SCARY RF?" data-pt="O que é o SCARY RF?"></h2>
             <p
               class="lead"
-              data-en="Scary-RF is a low-cost, open-source Sub-GHz RF research tool built on an ESP32 and a CC1101 transceiver. Capture, analyze and replay signals on 315/433 MHz, run a visual spectrum analyzer across 300-928 MHz, and store captures in Flipper .sub format on SD - plus WiFi Deauther, multi-platform BLE spam, presence-tag cloning and a Bad-BLE keyboard."
-              data-pt="O Scary-RF é uma ferramenta de pesquisa em RF Sub-GHz de baixo custo e código aberto, feita com um ESP32 e um transceptor CC1101. Capture, analise e reproduza sinais em 315/433 MHz, use o analisador visual de espectro em 300-928 MHz e salve capturas no formato .sub (Flipper) no SD - além de Deauther WiFi, BLE spam multi-plataforma, clonagem de presence tags e teclado Bad-BLE."
+              data-en="Scary-RF is a low-cost, open-source Sub-GHz RF research tool built on an ESP32 and a CC1101 transceiver. Capture, analyze and replay signals on 315/433 MHz, run a visual spectrum analyzer across 300-928 MHz, and store captures in Flipper .sub format on SD - plus WiFi Deauther, multi-platform BLE spam, presence-tag cloning, a Bad-BLE keyboard and Hollow Mode remote control between two devices over ESP-NOW."
+              data-pt="O Scary-RF é uma ferramenta de pesquisa em RF Sub-GHz de baixo custo e código aberto, feita com um ESP32 e um transceptor CC1101. Capture, analise e reproduza sinais em 315/433 MHz, use o analisador visual de espectro em 300-928 MHz e salve capturas no formato .sub (Flipper) no SD - além de Deauther WiFi, BLE spam multi-plataforma, clonagem de presence tags, teclado Bad-BLE e o Hollow Mode, controle remoto entre dois dispositivos via ESP-NOW."
             ></p>
             <div class="cta-row">
               <a class="btn-scary" href="flesh.html"
@@ -190,6 +190,13 @@
                 <p
                   data-en="Rogue BLE keyboard that runs DuckyScript files from /badusb/."
                   data-pt="Teclado BLE malicioso que executa arquivos DuckyScript de /badusb/."
+                ></p>
+              </div>
+              <div class="feature-card">
+                <h4 data-en="👻 Hollow Mode" data-pt="👻 Hollow Mode"></h4>
+                <p
+                  data-en="Remote-control one Scary-RF from another over ESP-NOW: the Master mirrors the Slave's screen live and drives it with its own buttons. Name-based pairing and an optional Long Range mode."
+                  data-pt="Controle um Scary-RF a partir de outro via ESP-NOW: o Master espelha a tela do Slave em tempo real e envia os botões. Pareamento por nome e modo Long Range opcional."
                 ></p>
               </div>
               <div class="feature-card">
